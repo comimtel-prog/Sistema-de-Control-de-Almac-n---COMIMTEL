@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COMIMTEL | Control de Almacén</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">⌘</div><div><b>COMIMTEL</b><small>CONTROL DE ALMACÉN</small></div></div>
+    <nav id="nav">
+      <button class="nav active" data-page="dashboard">▦ <span>Inicio</span></button>
+      <button class="nav" data-page="tools">🔧 <span>Control de herramientas</span></button>
+      <button class="nav" data-page="equipment">▣ <span>Control de equipos</span></button>
+      <button class="nav" data-page="consult">⌕ <span>Consulta de inventario</span></button>
+      <button class="nav" data-page="reports">▥ <span>Reportes</span></button>
+      <button class="nav" data-page="admin">⚙ <span>Centro de administración</span></button>
+    </nav>
+    <div class="side-bottom"><div class="secure">🛡 <span>Almacén principal<br><b>Control local activo</b></span></div><small>Prototipo inicial · COMIMTEL</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><b id="topTitle">Panel principal</b><small>Gestión y seguimiento de almacén</small></div><div class="topright"><span id="today"></span><span class="user">● Administrador principal</span></div></header>
+    <section id="content" class="content"></section>
+    <footer>CONTROL DE ALMACÉN · COMIMTEL <span>Los registros de esta versión se guardan en este navegador.</span></footer>
+  </main>
+</div>
+<div class="modal-backdrop" id="modal" hidden><div class="modal"><div class="modal-head"><h3 id="modalTitle"></h3><button class="icon-btn" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>

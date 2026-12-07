@@ -1,0 +1,39 @@
+CONTROL DE ALMACÉN · COMIMTEL — PROTOTIPO INICIAL
+==================================================
+
+CONTENIDO
+- index.html: aplicación.
+- styles.css: diseño adaptable.
+- app.js: lógica y almacenamiento local.
+
+CÓMO PROBAR
+1. Descomprime el ZIP.
+2. Abre index.html en Chrome o Edge.
+3. Los registros se guardan en el almacenamiento local del navegador.
+
+PUBLICACIÓN EN NETLIFY
+1. Entra a Netlify.
+2. Selecciona Add new site / Deploy manually.
+3. Arrastra la carpeta descomprimida (o publica su contenido).
+4. Netlify publicará los archivos estáticos.
+
+IMPORTANTE — ALCANCE DE ESTA VERSIÓN
+- Es un prototipo funcional de una sola instalación/navegador.
+- Los datos quedan guardados en localStorage del navegador.
+- No tiene todavía base de datos central ni sincronización entre varios usuarios/dispositivos.
+- No incluye autenticación real, contraseñas ni permisos seguros por usuario.
+- No usar todavía como registro oficial de almacén compartido ni cargar información sensible.
+- Para operación real de varios usuarios se debe conectar una base de datos y autenticación con roles, auditoría del servidor y copias de seguridad.
+
+FUNCIONES INCLUIDAS
+- Ingreso de herramientas y stock.
+- Entrega permanente con fecha automática y responsable.
+- Préstamos con fecha/hora límite y alerta visual de vencidos.
+- Registro de devolución y condición de retorno.
+- Registro de defectuosas / bajas y cálculo básico de duración.
+- Equipos por lote, tipo, marca y cantidad; registro por marca en filas separadas.
+- Consulta de inventario.
+- Panel estadístico, historial, auditoría básica.
+- Exportación CSV y respaldo/restauración JSON.
+
+Esta entrega es una base inicial para validar diseño y flujo. Revisar cálculos, políticas y casos operativos antes de producción.
